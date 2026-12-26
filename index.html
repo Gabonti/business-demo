@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Система управления бизнесом</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script>if (localStorage.theme === 'dark') document.documentElement.classList.add('dark');</script>
+</head>
+<body>
+  <aside class="side">
+    <div class="brand"><strong id="company"></strong><span id="about"></span></div>
+    <nav id="nav" aria-label="Разделы"></nav>
+    <div class="side-foot">
+      <p>Демо, данные вымышлены.<br>Состояние на <span id="asof"></span></p>
+      <button id="theme" type="button"><svg viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Тема</button>
+      <button id="reset" type="button"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Сбросить</button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+  <div id="tip" role="status" hidden></div>
+  <script src="sqljs/sql-wasm.js"></script>
+  <script src="server.js"></script>
+  <script src="office.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
